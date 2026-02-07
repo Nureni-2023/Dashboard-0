@@ -1,0 +1,132 @@
+@media (max-width: 1000px) {
+  body {
+    overflow-x: none;
+  }
+
+  .navbar {
+    flex-direction: column;
+  }
+
+  .navbar-section--2 {
+    display: none;
+    margin-left: 0;
+  }
+
+  .header {
+    flex-direction: row;
+    padding: auto;
+    width: 100%;
+    /* padding-right: 10rem; */
+    justify-content: center;
+  }
+
+  .header--1 {
+    width: 100%;
+    /* padding-right: 20rem; */
+  }
+  .header--2 {
+    /* display: none; */
+    width: 100%;
+  }
+  
+  .header--2 img{
+    width: 100rem;
+  }
+
+  .section--1-head {
+    font-size: 2.2rem;
+  }
+
+  .section--1-text {
+    font-size: 1rem;
+  }
+
+  .section--1-cont {
+    grid-template-columns: 18rem 18rem;
+    grid-template-rows: 24rem 24rem 24rem;
+    margin-left: 4rem;
+  }
+
+  .section--2 {
+    flex-direction: column-reverse;
+    justify-content: center;
+  }
+
+  .section--2-cont-2 {
+    margin-left: 16rem;
+    margin-bottom: 4rem;
+  }
+
+  .section--3 {
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .section--3-cont--1 img {
+    height: 32rem;
+    width: 28rem;
+  }
+
+  .section--3-cont-2 {
+    padding-left: 16rem;
+  }
+}
+
+/* Default Styles for Larger Screens (Desktops) */
+/* .header {
+  padding-top: 6rem;
+  padding-left: 2rem;
+  background-color: #fcc419;
+  width: 100%;
+  height: 150vh;
+  display: flex;
+  animation: pulse 5s infinite;
+} */
+
+/* ... (your existing desktop styles) ... */
+
+/* Tablet Styles */
+@media only screen and (max-width: 768px) {
+  .header {
+    height: auto; /* Adjust height for tablets */
+  }
+
+  .header-text--1 {
+    font-size: 2.5rem; /* Adjust font size for tablets */
+  }
+
+  .header-text--2 {
+    font-size: 1rem; /* Adjust font size for tablets */
+  }
+
+  .header-info {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    /* Adjust grid columns for tablets */
+  }
+
+  .create-acct,
+  .login,
+  .download-app {
+    width: 100%; /* Make header info items full-width on tablets */
+  }
+
+  /* Add specific tablet styles here */
+}
+
+/* Mobile Styles */
+@media only screen and (max-width: 480px) {
+  .header {
+    height: auto; /* Adjust height for mobile devices */
+  }
+
+  .header-text--1 {
+    font-size: 2rem; /* Adjust font size for mobile devices */
+  }
+
+  .header-text--2 {
+    font-size: 0.9rem; /* Adjust font size for mobile devices */
+  }
+
+  .header-info {
+    grid-template-columns
